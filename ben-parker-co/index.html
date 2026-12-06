@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ben Parker Co. — homepage concept by Merchant’s Web</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plate:#E6E9EB;      /* galvanized sheet */
+  --white:#F7F8F6;
+  --ink:#1D2125;        /* mill scale */
+  --steel:#7E878F;
+  --primer:#A3412A;     /* red-oxide primer */
+  --line:#C9CED2;
+}
+*{box-sizing:border-box;margin:0}
+html{background:var(--plate);color:var(--ink);font:400 17px/1.55 "Archivo",system-ui,sans-serif;font-variation-settings:"wdth" 100}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--primer);outline-offset:3px}
+.concept{background:var(--ink);color:var(--white);font-size:13px;padding:.45rem 1.25rem;text-align:center}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.25rem}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.mark{font-weight:800;font-size:1.25rem;letter-spacing:.01em;font-variation-settings:"wdth" 75;text-decoration:none}
+.mark span{color:var(--primer)}
+nav{display:flex;gap:1.6rem;font-size:.95rem}
+nav a{text-decoration:none}
+nav a:hover{color:var(--primer)}
+.call{font-weight:700;text-decoration:none;border-bottom:2px solid var(--primer)}
+
+/* hero: the statement on the left, the shop traveler on the right */
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:3rem;padding:4.5rem 0 4rem;align-items:start}
+h1{font-size:clamp(2.6rem,6.2vw,5.4rem);line-height:.92;font-weight:800;font-variation-settings:"wdth" 62;letter-spacing:-.01em}
+.lede{max-width:34rem;margin-top:1.6rem;font-size:1.15rem}
+.actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;padding:.95rem 1.4rem;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn.primary{background:var(--primer);border-color:var(--primer);color:var(--white)}
+.btn.primary:hover{background:#8c3622}
+.btn:not(.primary):hover{background:var(--ink);color:var(--white)}
+
+.traveler{background:var(--white);border:1px solid var(--line);box-shadow:0 1px 0 var(--line);padding:0;font-size:.92rem}
+.traveler header{border:0;border-bottom:2px solid var(--ink);padding:.8rem 1rem;font-weight:700;font-variation-settings:"wdth" 75;font-size:1rem}
+.traveler header small{font-weight:400;color:var(--steel)}
+.traveler dl{display:grid;grid-template-columns:8.5rem 1fr}
+.traveler dt,.traveler dd{padding:.7rem 1rem;border-bottom:1px solid var(--line)}
+.traveler dt{color:var(--steel)}
+.traveler dd{font-weight:600}
+.traveler .stamp{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1rem}
+.traveler .stamp b{color:var(--primer);border:2px solid var(--primer);padding:.15rem .5rem;transform:rotate(-3deg);font-variation-settings:"wdth" 75}
+
+/* photography placeholder: the shop supplies real work photos */
+.photo{margin:0 0 4.5rem;aspect-ratio:21/8;background:
+  repeating-linear-gradient(135deg,#cfd4d8 0 2px,transparent 2px 14px),var(--plate);
+  border:1px dashed var(--steel);display:grid;place-items:center;color:var(--steel);font-size:.95rem;text-align:center;padding:1rem}
+
+section{padding:4rem 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1;font-weight:800;font-variation-settings:"wdth" 70;max-width:22ch}
+.intro{max-width:44rem;margin-top:1rem;color:#3b4248}
+
+/* process: a real sequence, so it is numbered */
+.process{display:grid;grid-template-columns:repeat(4,1fr);margin-top:2.5rem;border:1px solid var(--line);background:var(--white)}
+.step{padding:1.4rem;border-right:1px solid var(--line)}
+.step:last-child{border-right:0}
+.step .n{font-weight:800;color:var(--primer);font-variation-settings:"wdth" 62;font-size:2.2rem;line-height:1}
+.step h3{font-size:1.1rem;margin:.6rem 0 .5rem}
+.step ul{padding-left:1rem;color:#3b4248;font-size:.95rem}
+
+.industries{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:2.5rem}
+.industries a{background:var(--plate);padding:1.3rem;text-decoration:none;min-height:8.5rem;display:flex;flex-direction:column;justify-content:space-between}
+.industries a:hover{background:var(--white)}
+.industries strong{font-size:1.15rem;font-variation-settings:"wdth" 80}
+.industries span{font-size:.9rem;color:#4a525a}
+
+.rfq{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:start}
+form{background:var(--white);border:1px solid var(--line);padding:1.5rem;display:grid;gap:1rem}
+label{display:grid;gap:.35rem;font-weight:600;font-size:.95rem}
+input,select,textarea{font:inherit;font-weight:400;padding:.7rem .8rem;border:1px solid var(--steel);background:#fff;color:var(--ink)}
+textarea{min-height:6rem}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.note{font-size:.85rem;color:var(--steel)}
+.direct{margin-top:1.5rem;font-size:1.05rem}
+.direct a{font-weight:700;font-size:1.6rem;font-variation-settings:"wdth" 75;text-decoration:none;display:block}
+
+footer{padding:2.5rem 0 3rem;border-top:2px solid var(--ink);display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;font-size:.92rem}
+
+@media (max-width:860px){
+  nav{display:none}
+  .hero,.rfq{grid-template-columns:1fr;gap:2rem}
+  .process,.industries{grid-template-columns:1fr 1fr}
+  .step:nth-child(2){border-right:0}
+  .step:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .photo{aspect-ratio:4/3}
+}
+@media (max-width:520px){
+  .process,.industries,.row{grid-template-columns:1fr}
+  .step{border-right:0;border-bottom:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<p class="concept">Homepage concept by Merchant’s Web for Ben Parker Co. — an unsolicited design study, not a live or affiliated site. Content comes from benparkerco.com.</p>
+<div class="wrap">
+  <header>
+    <a class="mark" href="#">BEN PARKER <span>CO.</span></a>
+    <nav aria-label="Main"><a href="#process">Capabilities</a><a href="#industries">Industries</a><a href="#work">Work</a><a href="#rfq">Request a quote</a></nav>
+    <a class="call" href="tel:+14236970088">(423) 697-0088</a>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>Heavy plate and structural steel, cut, formed and welded under one roof.</h1>
+      <p class="lede">Industrial metal fabrication in Chattanooga since 1995, for power, chemical, water and manufacturing projects nationwide.</p>
+      <div class="actions">
+        <a class="btn primary" href="#rfq">Send drawings for a quote</a>
+        <a class="btn" href="#process">See capabilities</a>
+      </div>
+    </div>
+    <aside class="traveler" aria-label="Shop summary">
+      <header>Shop traveler <small>· Ben Parker Co.</small></header>
+      <dl>
+        <dt>Established</dt><dd>1995</dd>
+        <dt>Location</dt><dd>Chattanooga, Tennessee</dd>
+        <dt>Products</dt><dd>Steel plate, structural &amp; miscellaneous steel, sheet metal</dd>
+        <dt>In house</dt><dd>Detailing, cutting, forming, machining, welding, paint &amp; powder coat</dd>
+        <dt>Serves</dt><dd>8 industries, nationwide</dd>
+      </dl>
+      <div class="stamp"><span>Ready for your drawings</span><b>RFQ</b></div>
+    </aside>
+  </div>
+
+  <figure class="photo" id="work"><figcaption>Shop photography goes here: a large fabricated assembly, the laser table mid-cut, and a finished load leaving the yard.<br>(Real project photos from the shop, not stock images.)</figcaption></figure>
+</div>
+
+<section id="process"><div class="wrap">
+  <h2>From drawing to delivered part</h2>
+  <p class="intro">One shop handles each step, so a job doesn’t bounce between vendors.</p>
+  <div class="process">
+    <div class="step"><div class="n">1</div><h3>Detail</h3><ul><li>In-house detailing</li><li>Drawing review</li></ul></div>
+    <div class="step"><div class="n">2</div><h3>Cut</h3><ul><li>Laser cutting</li><li>Plasma &amp; tube plasma</li><li>Waterjet cutting</li><li>Shearing, sawing, punching</li></ul></div>
+    <div class="step"><div class="n">3</div><h3>Form &amp; build</h3><ul><li>Metal forming</li><li>Rolling</li><li>CNC drilling, machining</li><li>Welding</li></ul></div>
+    <div class="step"><div class="n">4</div><h3>Finish</h3><ul><li>Paint</li><li>Powder coat</li></ul></div>
+  </div>
+</div></section>
+
+<section id="industries"><div class="wrap">
+  <h2>Industries we fabricate for</h2>
+  <div class="industries">
+    <a href="#"><strong>Power</strong><span>Structural and mechanical fabrication</span></a>
+    <a href="#"><strong>Chemical</strong><span>Heavy structural work</span></a>
+    <a href="#"><strong>Commercial contractors</strong><span>Light and heavy materials</span></a>
+    <a href="#"><strong>Water &amp; wastewater</strong><span>Precision components</span></a>
+    <a href="#"><strong>Industrial &amp; manufacturing</strong><span>Heavy components</span></a>
+    <a href="#"><strong>Mining &amp; minerals</strong><span>Components built to spec</span></a>
+    <a href="#"><strong>Pulp &amp; paper</strong><span>Craftsmanship, on schedule</span></a>
+    <a href="#"><strong>Agriculture</strong><span>Efficient, lightweight parts</span></a>
+  </div>
+</div></section>
+
+<section id="rfq"><div class="wrap rfq">
+  <div>
+    <h2>Request a quote</h2>
+    <p class="intro">Attach drawings or a scope, give us the material, quantity and when you need it, and we’ll get back to you.</p>
+    <p class="direct">Prefer to talk it through?<a href="tel:+14236970088">(423) 697-0088</a></p>
+  </div>
+  <form onsubmit="event.preventDefault()" aria-label="Request a quote (concept, not connected)">
+    <div class="row"><label>Name<input autocomplete="name"></label><label>Company<input autocomplete="organization"></label></div>
+    <div class="row"><label>Email<input type="email" autocomplete="email"></label><label>Phone<input type="tel" autocomplete="tel"></label></div>
+    <div class="row"><label>Industry<select><option>Power</option><option>Chemical</option><option>Commercial</option><option>Water &amp; wastewater</option><option>Industrial &amp; manufacturing</option><option>Mining &amp; minerals</option><option>Pulp &amp; paper</option><option>Agriculture</option><option>Other</option></select></label><label>Needed by<input type="date"></label></div>
+    <label>Scope, material and quantity<textarea></textarea></label>
+    <label>Drawings<input type="file" multiple></label>
+    <button class="btn primary" type="submit">Send request</button>
+    <p class="note">Concept form: not connected.</p>
+  </form>
+</div></section>
+
+<div class="wrap"><footer>
+  <div><strong>Ben Parker Co., Inc.</strong><br>Industrial metal fabrication · Chattanooga, TN</div>
+  <div><a href="tel:+14236970088">(423) 697-0088</a></div>
+  <div class="note">Concept by Merchant’s Web, Harrison TN</div>
+</footer></div>
+</body>
+</html>

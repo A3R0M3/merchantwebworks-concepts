@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kayak Ringgold · Kayak and tube rentals with shuttle · Ringgold, GA</title>
+<meta name="description" content="Kayak, tandem kayak and tube rentals with shuttle service on the creek in Ringgold, Georgia. Life jackets included.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-creek.webp" imagesrcset="img/hero-creek-900.webp 900w, img/hero-creek.webp 2000w" imagesizes="100vw" fetchpriority="high">
+<style>
+:root{
+  --indigo:#3E4095;   /* from their logo */
+  --indigo-dk:#2C2E73;
+  --aqua:#30C3E5;     /* the logo's wave */
+  --creek:#1E3530;    /* water in shade */
+  --mist:#E9F6FA;
+  --white:#FFFFFF;
+  --ink:#16202A;
+  --muted:#4F5B66;
+  --line:#CFDCE2;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible",system-ui,sans-serif;
+  --marker:"Permanent Marker","Comic Sans MS",cursive;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--indigo-dk);outline-offset:3px}
+.prices :focus-visible,.parties :focus-visible,.hero :focus-visible,footer :focus-visible{outline-color:#fff}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--indigo);color:#fff;padding:.6rem 1rem;border-radius:6px;z-index:9}
+.skip:focus{top:1rem}
+.wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.015em;margin:0}
+.concept{background:var(--ink);color:#b8c2ca;font-size:.8rem;text-align:center;padding:.45rem 1rem;margin:0}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;padding:.8rem 0;flex-wrap:wrap}
+.top .logo img{height:58px;width:auto}
+.top nav{display:flex;gap:1.5rem;font-weight:700;font-size:.98rem}
+.top nav a{text-decoration:none;color:var(--indigo)}
+.top nav a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;text-decoration-color:var(--aqua)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3.1rem;padding:.75rem 1.35rem;border-radius:999px;font:700 1.02rem/1 var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-book{background:var(--indigo);color:#fff}.btn-book:hover{background:var(--indigo-dk)}
+.btn-aqua{background:var(--aqua);color:var(--ink)}.btn-aqua:hover{background:#5fd3ee}
+.btn-ghost{border-color:currentColor;color:inherit;background:transparent}
+
+/* hero: the view from the boat */
+.hero{position:relative;min-height:min(74vh,680px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--creek)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 62%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,26,24,.78) 0%,rgba(14,26,24,.45) 42%,rgba(14,26,24,0) 70%),linear-gradient(180deg,rgba(14,26,24,0) 55%,rgba(14,26,24,.5) 100%)}
+.hero .wrap{position:relative;z-index:1;padding:clamp(2rem,5vw,3.5rem) 0 clamp(3rem,6vw,4.75rem)}
+.hero h1{font-size:clamp(2.5rem,5vw,4.3rem);line-height:.94;max-width:11ch}
+.hero p{font-size:clamp(1.1rem,1.6vw,1.3rem);max-width:34rem;margin:1.1rem 0 0}
+.hero .actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.hero .credit{position:absolute;right:1rem;bottom:.6rem;z-index:1;font-size:.8rem;opacity:.92}
+.tag{font-family:var(--marker);font-weight:400;letter-spacing:0;display:inline-block;transform:rotate(-2.5deg)}
+
+/* prices: the board at the Kayak Shack */
+.prices{background:var(--indigo);color:#fff;padding:clamp(3.5rem,7vw,5.5rem) 0}
+.prices .wrap{display:grid;grid-template-columns:1fr 1.6fr;gap:1.2rem clamp(2rem,5vw,5rem);align-items:start}
+.prices .wrap>div:first-child{grid-row:span 3}
+.prices h2{font-size:clamp(2.2rem,4vw,3.4rem);line-height:1}
+.prices .note{color:#cfd2f0;margin:1rem 0 0;max-width:24rem}
+.board{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.board li{background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.18);border-radius:14px;padding:1.3rem 1.4rem 1.4rem;display:flex;flex-direction:column;gap:.2rem}
+.board .what{font-weight:700;font-size:1.1rem}
+.board .price{font:800 3.1rem/1 var(--display);letter-spacing:-.02em;color:var(--aqua)}
+.board .inc{color:#cfd2f0;font-size:.95rem}
+.prices .fine{grid-column:2;color:#cfd2f0;font-size:.95rem;margin:0;max-width:52ch}
+
+/* how the float works: a real sequence */
+.float{padding:clamp(4rem,8vw,6.5rem) 0;background:var(--mist)}
+.float h2{font-size:clamp(2.2rem,4vw,3.4rem);line-height:1}
+.float .lead{max-width:38rem;margin:.9rem 0 0;color:var(--muted);font-size:1.1rem}
+.lanes{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2.6rem}
+.lane{background:var(--white);border-radius:16px;padding:1.6rem 1.6rem 1.8rem;position:relative}
+.lane h3{font-size:1.6rem;display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+.lane h3 small{font:400 1rem/1 var(--body);color:var(--muted);white-space:nowrap}
+.lane ol{list-style:none;margin:1.4rem 0 0;padding:0;position:relative}
+.lane ol::before{content:"";position:absolute;left:14px;top:10px;bottom:10px;width:3px;border-radius:3px;background:var(--aqua);opacity:.55}
+.lane li{position:relative;padding:0 0 1.1rem 2.9rem}
+.lane li:last-child{padding-bottom:0}
+.lane li::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:31px;height:31px;border-radius:50%;background:var(--indigo);color:#fff;font:800 .95rem/31px var(--display);text-align:center}
+.lane ol{counter-reset:step}
+.lane li strong{display:block}
+.lane li span{color:var(--muted)}
+.map-link{display:inline-block;margin-top:1.5rem;font-weight:700;color:var(--indigo)}
+
+/* know before you go */
+.know{padding:clamp(4rem,8vw,6.5rem) 0}
+.know .wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(2rem,5vw,5rem)}
+.know h2{font-size:clamp(2.2rem,4vw,3.4rem);line-height:1}
+.know .weather{margin-top:1.6rem;padding:1.2rem 1.3rem;background:var(--mist);border-radius:10px;color:#2a3640}
+.know .weather strong{display:block;margin-bottom:.25rem}
+.bring{display:grid;grid-template-columns:1fr 1fr;gap:0 2.5rem;margin:0;padding:0;list-style:none}
+.bring li{padding:.95rem 0;border-bottom:1px solid var(--line)}
+.bring li strong{display:block}
+.bring li span{color:var(--muted)}
+.bring .quip{font-family:var(--marker);color:var(--indigo);font-size:1.05rem}
+
+/* parties */
+.parties{background:var(--creek);color:#fff;padding:clamp(4rem,8vw,6.5rem) 0;position:relative;overflow:hidden}
+.parties .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.parties h2{font-size:clamp(2.2rem,4vw,3.4rem);line-height:1}
+.parties p.lead{color:#c9d6d2;margin:.9rem 0 0;max-width:30rem}
+.pkgs{display:grid;gap:1rem;margin-top:1.8rem}
+.pkg{border:1.5px solid rgba(255,255,255,.2);border-radius:14px;padding:1.2rem 1.4rem}
+.pkg header{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.pkg h3{font-size:1.45rem}
+.pkg .price{font:800 2rem/1 var(--display);color:var(--aqua)}
+.pkg p{margin:.35rem 0 0;color:#c9d6d2;font-size:.97rem}
+.parties .actions{margin-top:1.6rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.parties figure{margin:0;position:relative}
+.parties figure img{width:100%;border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.parties figure .tag{position:absolute;left:1rem;bottom:-1rem;background:#fff;color:var(--indigo);padding:.35rem .8rem;border-radius:4px;font-size:1.15rem;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+
+/* story: told in their own facts, with their photos */
+.story{padding:clamp(4.5rem,9vw,7rem) 0}
+.story-head{max-width:46rem}
+.story h2{font-size:clamp(2.4rem,4.6vw,4rem);line-height:.98}
+.story-head p{max-width:36rem;font-size:1.15rem;color:#2a3640;margin:1.1rem 0 0}
+.timeline{list-style:none;margin:3rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem}
+.timeline figure{margin:0}
+.timeline img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:var(--mist)}
+.timeline .when{font:800 1.05rem/1 var(--display);color:var(--indigo);margin:1rem 0 .3rem}
+.timeline p{margin:0;color:var(--muted);font-size:.97rem}
+.timeline .named{font-family:var(--marker);color:var(--ink);font-size:1.1rem}
+.sign{margin-top:2.5rem;font-style:italic;color:var(--muted)}
+
+/* creek care */
+.care{background:var(--mist);padding:clamp(3.5rem,7vw,5rem) 0}
+.care .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.care h2{font-size:clamp(2rem,3.6vw,3rem);line-height:1}
+.care p{color:#2a3640;margin:.9rem 0 0}
+.care img{border-radius:16px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.care small{display:block;color:var(--muted);font-size:.85rem;margin-top:.4rem}
+
+/* find us */
+.find{padding:clamp(4rem,8vw,6rem) 0}
+.find .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem)}
+.find h2{font-size:clamp(2.2rem,4vw,3.4rem);line-height:1}
+.find p{color:#2a3640}
+.find dl{margin:1.4rem 0 0;display:grid;grid-template-columns:9rem 1fr;gap:.6rem 1rem}
+.find dt{color:var(--muted)}
+.find dd{margin:0;font-weight:700}
+.find dd a{text-underline-offset:3px}
+.find figure{margin:0}
+.find figure img{border-radius:16px;width:100%;aspect-ratio:2/1;object-fit:cover}
+.find figure figcaption{color:var(--muted);font-size:.9rem;margin-top:.5rem}
+
+
+.gift{background:var(--aqua);color:var(--ink);padding:1.4rem 0}
+.gift .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap}
+.gift p{margin:0;font:800 clamp(1.3rem,2.2vw,1.7rem)/1.1 var(--display)}
+
+footer{background:var(--ink);color:#aab4bc;font-size:.85rem;padding:2.4rem 0 3rem}
+footer .wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:2rem}
+footer a{color:#d4dbe0}
+footer ul{margin:.4rem 0 0;padding-left:1rem}
+
+@media (max-width:960px){
+  .top nav{order:3;width:100%;flex-wrap:wrap;gap:.2rem 1.2rem}
+  .top nav a{padding:.45rem 0}
+  .prices .wrap,.know .wrap,.parties .wrap,.care .wrap,.find .wrap,footer .wrap{grid-template-columns:1fr}
+  .prices .fine{grid-column:auto}
+  .lanes{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .top .logo img{height:46px}
+  .board{grid-template-columns:1fr 1fr}
+  .board .price{font-size:2.4rem}
+  .bring{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .hero{min-height:64vh}
+  .hero::after{background:linear-gradient(180deg,rgba(14,26,24,.15) 0%,rgba(14,26,24,.8) 60%)}
+  .hero .wrap{padding-bottom:4.2rem}
+  .hero .credit{left:1.25rem;right:1.25rem;bottom:.8rem;line-height:1.35}
+  .hero .actions .btn{flex:1 1 100%}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<p class="concept">Concept by Merchant’s Web, not the live site. Copy adapted from kayakringgold.com; photos are theirs except the two marked illustrative.</p>
+
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#top"><img src="img/logo.png" alt="Kayak Ringgold" width="575" height="277"></a>
+    <nav aria-label="Main"><a href="#prices">Prices</a><a href="#float">How it works</a><a href="#parties">Parties</a><a href="#story">Our story</a><a href="#find">Find us</a></nav>
+    <a class="btn btn-book" href="https://fareharbor.com/embeds/book/kayakringgold/?full-items=yes&amp;flow=716212">Book now</a>
+  </header>
+</div>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <img src="img/hero-creek.webp" srcset="img/hero-creek-900.webp 900w, img/hero-creek.webp 2000w" sizes="100vw" alt="View from the front of a red kayak, following two kayakers down a tree-lined creek" width="2000" height="1125" fetchpriority="high">
+  <div class="wrap">
+    <h1 id="h1">Kayaks, tubes and a shuttle back to your car.</h1>
+    <p>Float the creek in Ringgold, Georgia. Every rental includes a life jacket and the shuttle; kayaks include paddles.</p>
+    <div class="actions">
+      <a class="btn btn-aqua" href="https://fareharbor.com/embeds/book/kayakringgold/?full-items=yes&amp;flow=716212">Book a float</a>
+      <a class="btn btn-ghost" href="#prices">See prices</a>
+    </div>
+  </div>
+  <span class="credit">Illustrative photo of Swatara Creek, Pennsylvania (McChizzle, public domain). The real site would use Kayak Ringgold’s own.</span>
+</section>
+
+<section class="prices" id="prices" aria-labelledby="p-h"><div class="wrap">
+  <div>
+    <h2 id="p-h">Prices</h2>
+    <p class="note">Reservations aren’t required, but they’re recommended. Each rental includes a life jacket and the shuttle.</p>
+  </div>
+  <ul class="board">
+    <li><span class="what">Tube</span><span class="price">$20</span><span class="inc">Usually 1–1.5 hours on the water</span></li>
+    <li><span class="what">Single kayak</span><span class="price">$45</span><span class="inc">Paddle included · ages 12+</span></li>
+    <li><span class="what">Tandem kayak</span><span class="price">$60</span><span class="inc">Paddle included · at least one adult aboard</span></li>
+    <li><span class="what">Shuttle only</span><span class="price">$12</span><span class="inc">Per boat, your own kayak, Nature Trail to high school route</span></li>
+  </ul>
+  <p class="fine">Shuttle only needs no reservation: check in at the put-in before 2 pm; the last shuttle is at 5 pm. Single kayaks are for ages 12 and up; tandems have no minimum age. Tubing starts at age 4 on your own tube, younger in a tube with a parent. Parents sign a waiver for children.</p>
+</div></section>
+
+<section class="float" id="float" aria-labelledby="f-h"><div class="wrap">
+  <h2 id="f-h">How the float works</h2>
+  <p class="lead">Start at the Kayak Shack. You float, and we handle the driving.</p>
+  <div class="lanes">
+    <div class="lane">
+      <h3>Kayaks <small>usually 2–3 hours</small></h3>
+      <ol>
+        <li><strong>Check in at the Kayak Shack</strong><span>Bring your driver’s license.</span></li>
+        <li><strong>Put in at the Ringgold Nature Trail</strong></li>
+        <li><strong>Float to the take-out behind Ringgold High School</strong><span>Time depends on how swift the water is and how much you paddle.</span></li>
+        <li><strong>The shuttle brings you back to your car</strong></li>
+      </ol>
+    </div>
+    <div class="lane">
+      <h3>Tubes <small>usually 1–1.5 hours</small></h3>
+      <ol>
+        <li><strong>Check in at the Kayak Shack</strong><span>Wear shoes that can get wet.</span></li>
+        <li><strong>We shuttle you upstream</strong><span>To the put-in near the water plant.</span></li>
+        <li><strong>Float back to your car</strong><span>Tubers will get wet!</span></li>
+      </ol>
+    </div>
+  </div>
+  <p class="lead" style="font-size:1rem;margin-top:1.6rem">Kayaks put in at the Ringgold Nature Trail and take out behind Ringgold High School. Tubes start at the put-in near the water plant and float back to the launch. <a class="map-link" style="margin:0" href="img/route-map.webp">Open the route map</a></p>
+</div></section>
+
+<section class="know" aria-labelledby="k-h"><div class="wrap">
+  <div>
+    <h2 id="k-h">Know before you go</h2>
+    <div class="weather"><strong>High water or storms?</strong>If the creek is too high or swift, or there’s lightning or heavy rain nearby, we won’t put anyone on the water. Refunds aren’t given for weather or creek conditions, but your trip can be rebooked at no cost.</div>
+  </div>
+  <ul class="bring">
+    <li><strong>Driver’s license</strong><span>For check-in.</span></li>
+    <li><strong>Life jackets for everyone on the water</strong><span>We have them for you. Under 13 must wear one at all times.</span></li>
+    <li><strong>Sunscreen, bug spray, a dry bag for your phone</strong><span>And bottled water on hot days.</span></li>
+    <li><strong>Shoes that can get wet</strong><span>Tubers especially. The Kayak Shack has water shoes, dry bags, snacks and drinks.</span></li>
+    <li><strong>Coolers welcome</strong><span class="quip">We don’t want to know what’s in them.</span></li>
+    <li><strong>No glass at all</strong><span>Glass isn’t permitted.</span></li>
+    <li><strong>Stay in your boat</strong><span>We don’t advise getting out to swim.</span></li>
+    <li><strong>A change of clothes</strong><span>Your feet will get wet getting in and out.</span></li>
+    <li><strong>A great attitude</strong><span>And your sense of adventure.</span></li>
+  </ul>
+</div></section>
+
+<section class="parties" id="parties" aria-labelledby="pa-h"><div class="wrap">
+  <div>
+    <h2 id="pa-h">Birthday and group parties</h2>
+    <p class="lead">For all ages. Bring your own cake, picnic or food. Each party gets the pavilion for an hour: 15 minutes to decorate and 45 for the party.</p>
+    <div class="pkgs">
+      <article class="pkg"><header><h3>Totally Tubular Tubing Party</h3><span class="price">$275</span></header>
+        <p>2–2.5 hours. 10 tubes, 10 Icees, shuttles, and life jackets for kids under 13. Extra tubers $15 each (no Icee). Tubers 5 and over ride their own tube; under 5 ride with an adult. Life jackets fit 40 lbs and up, so bring a flotation device for smaller children.</p></article>
+      <article class="pkg"><header><h3>Yakking Party</h3><span class="price">$425</span></header>
+        <p>4 hours. 8 kayakers ages 10 and up, 8 Icees or soft drinks, shuttles and life jackets.</p></article>
+    </div>
+    <div class="actions">
+      <a class="btn btn-aqua" href="sms:+17068972969">Text us your party date and time</a>
+      <span style="align-self:center;color:#c9d6d2">706-897-2969 · parties must be scheduled in advance</span>
+    </div>
+  </div>
+  <figure>
+    <img src="img/tubers.webp" alt="A group of kids in life jackets with pink and blue tubes at the creek" loading="lazy" width="461" height="346">
+  </figure>
+</div></section>
+
+<section class="story" id="story" aria-labelledby="s-h"><div class="wrap">
+  <div class="story-head">
+    <h2 id="s-h">Two best friends, five little kayaks, and a lot of naming things</h2>
+    <p>Christy Chapman and Julie Phy were already business owners in the Ringgold area when, over a “mom drink,” they decided to turn their love of kayaking into a business. The LLC, the logo and the website were up within 48 hours. They owned five little sit-in kayaks and no way of hauling anyone yet.</p>
+  </div>
+  <ol class="timeline">
+    <li><figure><img src="img/launch.webp" alt="A van and a pop-up tent at the creek launch" loading="lazy" width="508" height="381"></figure>
+      <p class="when">Labor Day 2021</p><p>Opening weekend: a tent and a table at the creek, a rented golf cart and a shuttle bus. They had driven a 350k-mile van named <span class="named">Betty</span> to South Mississippi for 15 Jackson kayaks. Four fit in the van; a borrowed trailer brought the rest.</p></li>
+    <li><figure><img src="img/bus.webp" alt="A white and blue short bus" loading="lazy" width="499" height="318"></figure>
+      <p class="when">2022</p><p>A yellow short bus from deep in East Tennessee broke down on the way home. They painted him in a driveway and named him <span class="named">Willie</span>.</p></li>
+    <li><figure><img src="img/shack.webp" style="object-position:12% 50%" alt="The Kayak Shack, a small painted building, beside the van and a trailer of kayaks" loading="lazy" width="819" height="414"></figure>
+      <p class="when">2023</p><p>The city let them rent the old concession stand. They ran out the critters, reroofed it, painted it and named it <span class="named">The Kayak Shack</span>.</p></li>
+    <li><figure><img src="img/founders.webp" alt="Christy and Julie in Kayak Ringgold shirts beside the kayaks" loading="lazy" width="451" height="338"></figure>
+      <p class="when">And still adding</p><p>More rentals and gear, “to get people off the couch and outdoors to enjoy our beautiful city of Ringgold, GA.”</p></li>
+  </ol>
+  <p class="sign">“We look forward to our summers with you!” — Christy &amp; Julie</p>
+</div></section>
+
+<section class="care" aria-labelledby="c-h"><div class="wrap">
+  <div>
+    <h2 id="c-h">Keeping Ringgold’s creeks clean</h2>
+    <p>Kayak Ringgold is committed to cleaning the streams of Ringgold and conserving the nature and wildlife that call our creeks home. Some genuinely amazing people have helped by pulling barrels and junk out of the creek and cleaning up downed trees after storms. Along the way we’ve learned how heavy tires are when you pull them off the bottom of the creek.</p>
+  </div>
+  <figure style="margin:0"><img src="img/creek-above.webp" alt="Kayakers paddling a quiet, tree-lined creek" loading="lazy" width="1400" height="928"><figcaption><small>Illustrative photo of a creek in Chippokes Plantation State Park, Virginia (Virginia State Parks, CC BY 2.0)</small></figcaption></figure>
+</div></section>
+
+
+<div class="gift"><div class="wrap"><p>Gift cards are available.</p><a class="btn btn-book" href="https://fareharbor.com/embeds/book/kayakringgold/items/369083/?full-items=yes&amp;flow=716212">Buy a gift card</a></div></div>
+
+<section class="find" id="find" aria-labelledby="fi-h"><div class="wrap">
+  <div>
+    <h2 id="fi-h">Find the Kayak Shack</h2>
+    <p>We’re at the Dragging Canoe launch, in the same park as the pickleball courts off Emberson Drive, behind the Ringgold Pool and Patriot Hall. When you pull into the park, continue straight until you see the little Kayak Shack, and look for the bus in the large parking lot.</p>
+    <dl>
+      <dt>Address</dt><dd><a href="https://www.openstreetmap.org/search?query=272%20Emberson%20Dr%2C%20Ringgold%2C%20GA">272 Emberson Dr, Ringgold, GA</a></dd>
+      <dt>Call</dt><dd><a href="tel:+14235939444">423-593-9444</a></dd>
+      <dt>Alternate phone</dt><dd><a href="tel:+17066183050">706-618-3050</a></dd>
+      <dt>Follow</dt><dd><a href="https://www.facebook.com/Kayak-Ringgold-108592791502982">Facebook</a></dd>
+    </dl>
+  </div>
+  <figure><img src="img/bus-group.webp" alt="A group of paddlers in front of the Kayak Ringgold shuttle bus" loading="lazy" width="425" height="319"><figcaption>Look for the bus.</figcaption></figure>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><strong style="color:#fff">Kayak Ringgold Inc</strong><br>Kayaking · Tubing · Shuttle · Ringgold, Georgia</div>
+  <div>Concept by Merchant’s Web, Harrison, TN. Logo, words and photos of Kayak Ringgold from kayakringgold.com. Illustrative photos via Wikimedia Commons:
+    <ul><li>Creek from a kayak: McChizzle, <a href="https://commons.wikimedia.org/wiki/File:Kayaking_on_the_Swatara_Creek.jpg">public domain</a></li>
+    <li>Kayakers on a creek: Virginia State Parks, <a href="https://commons.wikimedia.org/wiki/File:Kayaking_the_creek_at_Chippokes_Plantation_State_Park_Virginia_(18622960408).jpg">CC BY 2.0</a></li></ul>
+  </div>
+</div></footer>
+</body>
+</html>
