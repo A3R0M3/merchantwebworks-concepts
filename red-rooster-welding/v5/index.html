@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Rooster Welding · Welding, Repair and Custom Fabrication in Tennessee and Georgia</title>
+<meta name="description" content="Red Rooster Welding, Rossville, GA. Welding, repair and custom fabrication in Tennessee and Georgia. Residential and commercial. Repairs can be done in our shop or in the field.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#a82029">
+<link rel="icon" href="img/work/badge.webp">
+<link rel="preload" href="fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face {
+  font-family: "Libre Franklin";
+  src: url("fonts/libre-franklin-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --red: #a82029;
+  --red-deep: #8d1520;
+  --paper: #eef1f2;
+  --white: #fff;
+  --ink: #242024;
+  --steel: #243039;
+  --light-steel: #d8e0e3;
+  --rule: #c4bab0;
+  --gutter: clamp(1.25rem, 4vw, 6rem);
+  --section: clamp(3.5rem, 6vw, 7.5rem);
+  --measure: 148rem;
+  --font: "Libre Franklin", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.6 var(--font);
+}
+::selection { background: var(--red-deep); color: var(--white); }
+a { color: inherit; text-underline-offset: .24em; }
+a:hover { text-decoration-thickness: .13em; }
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+  box-shadow: 0 0 0 4px var(--white);
+}
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p, figure, blockquote, ul { margin: 0; }
+p, li, blockquote { text-wrap: pretty; }
+h1, h2 {
+  font-weight: 900;
+  line-height: 1.06;
+  letter-spacing: -.037em;
+  text-wrap: balance;
+}
+h2 { font-size: clamp(2.1rem, 4vw, 4.6rem); }
+h3 { line-height: 1.3; }
+.frame { width: min(100% - 2 * var(--gutter), var(--measure)); margin-inline: auto; }
+.skip {
+  position: fixed;
+  z-index: 2;
+  inset: .75rem auto auto .75rem;
+  padding: .65rem 1rem;
+  background: var(--white);
+  transform: translateY(-180%);
+}
+.skip:focus { transform: none; }
+.concept {
+  padding: .55rem var(--gutter);
+  background: var(--paper);
+  text-align: center;
+  font-size: .75rem;
+  line-height: 1.4;
+}
+
+.site-header { background: var(--white); }
+.header-inner {
+  display: flex;
+  min-height: 5.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem 1.5rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .8rem;
+  font: 860 clamp(1rem, 1.6vw, 1.45rem)/1.15 var(--font);
+  text-decoration: none;
+}
+.brand img { width: 3.35rem; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 clamp(.85rem, 2.6vw, 3.2rem); }
+nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-weight: 650;
+  text-decoration-color: transparent;
+}
+nav a:hover { color: var(--red-deep); text-decoration-color: currentColor; }
+
+.hero { color: var(--white); }
+.masthead {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(16rem, 1fr);
+  align-items: end;
+  gap: clamp(1.3rem, 4vw, 5rem);
+  padding: clamp(2.25rem, 4.5vw, 6rem) max(var(--gutter), (100vw - var(--measure)) / 2) clamp(2rem, 3.6vw, 4.5rem);
+  background: var(--red);
+}
+.masthead h1 {
+  max-width: 20ch;
+  font-size: clamp(3.15rem, 5.25vw, 6rem);
+  text-wrap: initial;
+}
+.masthead-badge {
+  width: clamp(7rem, 10vw, 9rem);
+  margin-bottom: 1rem;
+}
+.region {
+  display: block;
+  margin-top: .9rem;
+  font: 650 clamp(1rem, 1.6vw, 1.6rem)/1.3 var(--font);
+  letter-spacing: normal;
+}
+.hero-action { max-width: 25rem; }
+.hero-action p { max-width: 29ch; font-size: clamp(1rem, 1.35vw, 1.3rem); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem 1.25rem; margin-top: .9rem; }
+.button, .text-action {
+  display: inline-flex;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  font-weight: 750;
+  line-height: 1.3;
+}
+.button {
+  padding: .75rem 1.05rem;
+  border: 1px solid transparent;
+  border-radius: .2rem;
+  background: var(--white);
+  color: var(--red-deep);
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+.button:hover { background: var(--ink); color: var(--white); border-color: var(--white); }
+.icon {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: none;
+  background: currentColor;
+}
+.phone-icon { mask: url("icons/phone.svg") center / contain no-repeat; }
+.mail-icon { mask: url("icons/mail.svg") center / contain no-repeat; }
+.hero-photos {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: .35rem;
+}
+.hero-photos figure { min-width: 0; }
+.hero-photos img {
+  width: 100%;
+  height: clamp(13rem, 30vw, 38rem);
+  object-fit: cover;
+}
+.hero-photos .shop img { object-position: 50% 44%; }
+.hero-photos .field img { object-position: 55% 69%; }
+.hero-photos figcaption {
+  padding: .6rem clamp(.65rem, 2vw, 1.7rem);
+  color: var(--white);
+  background: var(--steel);
+  font-size: .85rem;
+  font-weight: 650;
+}
+.hero-photos .shop figcaption { padding-left: max(var(--gutter), (100vw - var(--measure)) / 2); }
+
+.work, .about { padding-block: var(--section); }
+.section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .8fr);
+  align-items: end;
+  gap: .85rem 2rem;
+  margin-bottom: clamp(1.4rem, 3vw, 3.5rem);
+}
+.section-head p { max-width: 49ch; }
+.projects {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(.6rem, 1.8vw, 2rem);
+}
+.projects figure { min-width: 0; }
+.projects .project-lead { grid-column: span 2; }
+.projects img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.projects .project-lead img { aspect-ratio: 4 / 3; }
+.projects .rail img { object-position: 50% 70%; }
+.projects .barge img { object-position: 50% 72%; }
+.projects figcaption {
+  padding: .65rem 0 .8rem;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 700;
+  line-height: 1.35;
+}
+.job-log {
+  max-width: 66rem;
+  margin-top: clamp(1.3rem, 3vw, 3rem);
+  border-block: 1px solid var(--rule);
+}
+.job-log h3 {
+  padding-block: .85rem;
+  color: var(--red-deep);
+  font-size: 1rem;
+  font-weight: 750;
+}
+.job-log p { max-width: 66ch; margin-bottom: .9rem; }
+.job-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .35rem 1.75rem;
+  padding: 0 0 1.35rem 1.15rem;
+}
+
+.services { background: var(--white); padding: var(--section) var(--gutter); }
+.services .frame, .qualifications .frame, .contact .frame { width: min(100%, var(--measure)); }
+.section-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(1.75rem, 5vw, 7rem);
+}
+.section-split h2, .contact h2 { text-wrap: initial; }
+.section-split h2 + p { margin-top: 1rem; max-width: 52ch; }
+.service-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.2rem;
+  padding: 0;
+  margin-block: 1.6rem;
+  list-style: none;
+}
+.service-list li { padding: .55rem 0; border-top: 1px solid var(--rule); font-weight: 700; }
+.services .button { background: var(--red); color: var(--white); }
+.services .button:hover { background: var(--red-deep); }
+.service-photo {
+  width: 100%;
+  aspect-ratio: 5/4;
+  object-fit: cover;
+  object-position: 43% 50%;
+}
+.send { border-top: 2px solid var(--ink); padding-top: 1rem; }
+.send p { margin-top: .35rem; }
+
+.qualifications { padding: clamp(1rem, 2vw, 2.5rem) var(--gutter); background: var(--steel); color: var(--white); }
+.qualifications .section-split {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  min-height: 29rem;
+}
+.spec { padding-block: clamp(1.75rem, 4vw, 4.5rem); }
+.spec h2 { max-width: 17ch; }
+.spec ul { padding: 0; margin-top: 1.4rem; list-style: none; }
+.spec li { padding: .75rem 0; border-top: 1px solid #72808a; }
+.spec li span { display: block; color: var(--light-steel); }
+.detail-photo {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+.about-inner {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr);
+  align-items: start;
+  gap: 1.25rem clamp(2rem, 6vw, 8rem);
+}
+.about h2 { color: var(--red-deep); text-wrap: initial; }
+.about ul {
+  margin-top: 1.25rem;
+  padding-left: 1.1rem;
+  font-weight: 650;
+}
+.about blockquote {
+  border-top: 2px solid var(--red);
+  padding-top: 1rem;
+  max-width: 56ch;
+  font-size: clamp(1.1rem, 2vw, 1.8rem);
+  line-height: 1.5;
+  font-weight: 550;
+}
+.about blockquote + p { margin-top: 1rem; }
+
+.contact { padding: var(--section) var(--gutter); color: var(--white); background: var(--red); }
+.contact h2 { max-width: 19ch; }
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1fr;
+  gap: 1.3rem 2rem;
+  margin-top: 2rem;
+}
+.contact-grid > div { min-width: 0; border-top: 1px solid #f0b2b6; padding-top: .85rem; }
+.contact h3 { margin-bottom: .45rem; }
+.contact a { display: table; min-height: 2.75rem; padding-block: .4rem; overflow-wrap: anywhere; }
+.contact .phone-number { font-size: clamp(1.1rem, 2.1vw, 1.85rem); font-weight: 750; }
+.contact address { font-style: normal; }
+footer { background: var(--ink); color: var(--white); }
+footer .frame {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .3rem 2rem;
+  padding-block: 1.3rem;
+  font-size: .82rem;
+}
+
+@media (max-width: 64rem) {
+  .masthead { grid-template-columns: minmax(0, 1fr) minmax(14rem, .5fr); }
+  .masthead h1 { font-size: clamp(2.75rem, 5.3vw, 3.6rem); }
+}
+@media (max-width: 52rem) {
+  .header-inner { padding-block: .55rem 0; min-height: auto; flex-wrap: wrap; }
+  nav { gap: 0 clamp(.75rem, 3vw, 1.75rem); font-size: .88rem; }
+  .masthead { grid-template-columns: minmax(0, 1fr); }
+  .masthead h1 { max-width: 18ch; font-size: clamp(2.65rem, 7.4vw, 4.4rem); }
+  .hero-action { max-width: none; }
+  .hero-action p { max-width: 42ch; }
+  .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 39rem) {
+  .header-inner { align-items: flex-start; gap: .4rem 0; }
+  .brand img { width: 2.75rem; }
+  nav { width: 100%; justify-content: space-between; gap: 0 .55rem; border-top: 1px solid var(--rule); }
+  nav a { font-size: clamp(.74rem, 3.35vw, .92rem); }
+  .masthead { padding-block: 1.7rem 1.5rem; }
+  .masthead h1 { font-size: clamp(2.05rem, 8.2vw, 3.25rem); }
+  .masthead-badge { width: 5rem; }
+  .region { margin-top: .65rem; }
+  .hero-photos { grid-template-columns: 1.22fr 1fr; gap: .25rem; }
+  .hero-photos img { height: clamp(8.75rem, 40vw, 13rem); }
+  .hero-photos .shop img { object-position: 56% 55%; }
+  .hero-photos .field img { object-position: 71% 72%; }
+  .hero-photos figcaption { min-height: 3.2rem; display: flex; align-items: center; font-size: .76rem; }
+  .section-head, .section-split, .about-inner, .contact-grid, .qualifications .section-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem .75rem; }
+  .job-list { grid-template-columns: 1fr; }
+  .spec { padding-bottom: 0; }
+  .qualifications { padding-bottom: 2rem; }
+  .detail-photo { height: auto; }
+  .about blockquote { margin-top: .3rem; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="concept">Concept by Merchant’s Web, not the live site. Logo and photos are Red Rooster Welding’s own; copy adapted from redroosterwelding.com.</p>
+
+<header class="site-header">
+  <div class="frame header-inner">
+    <a class="brand" href="#main">
+      <img src="img/work/badge.webp" alt="" width="520" height="544">
+      <span>Red Rooster Welding</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#work">Our work</a>
+      <a href="#services">Services</a>
+      <a href="#qualifications">Qualifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="masthead">
+      <div>
+        <img class="masthead-badge" src="img/work/badge.webp" alt="Red Rooster Welding and Fabrication" width="520" height="544">
+        <h1 id="hero-h">Welding, fabrication and repair <span class="region">in Tennessee and Georgia.</span></h1>
+      </div>
+      <div class="hero-action">
+        <p>Repairs can be done in our shop or in the field.</p>
+        <div class="actions">
+          <a class="button" href="tel:+14236530995"><span class="icon phone-icon" aria-hidden="true"></span>Call 423-653-0995</a>
+          <a class="text-action" href="mailto:redroosterwelding@gmail.com?subject=Welding%20job&amp;body=Hi%20Red%20Rooster%2C%0A%0AWhat%20it%20is%20and%20what%20needs%20doing%3A%0A%0AWhere%20it%20is%3A%0A%0A(Attach%20a%20photo%20or%20two%20if%20you%20can.)">Email us a photo</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-photos">
+      <figure class="shop">
+        <img src="img/work/shop-cutting.webp"
+             srcset="img/work/shop-cutting-480.webp 480w, img/grid/shop-cutting.webp 900w, img/work/shop-cutting.webp 1200w"
+             sizes="(max-width: 39rem) 55vw, 63vw" alt="Sparks flying as a welder cuts steel in the shop"
+             width="1200" height="675" fetchpriority="high">
+        <figcaption>Cutting steel</figcaption>
+      </figure>
+      <figure class="field">
+        <img src="img/work/quarry-field.webp"
+             srcset="img/work/quarry-field-480.webp 480w, img/work/quarry-field-800.webp 800w, img/work/quarry-field.webp 1400w"
+             sizes="(max-width: 39rem) 45vw, 37vw" alt="A Red Rooster worker beside a quarry crusher, with the service truck parked alongside"
+             width="1400" height="1050">
+        <figcaption>In the field at a quarry</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="work frame" id="work" aria-labelledby="work-h">
+    <div class="section-head">
+      <h2 id="work-h">Our work</h2>
+      <p>Not only do we weld our own projects but much of our welding services are repairs of existing items.</p>
+    </div>
+    <div class="projects">
+      <figure class="project-lead">
+        <img src="img/grid/overhead.webp" alt="A welder under a helmet, the arc throwing light across the shop" width="900" height="675" loading="lazy" decoding="async">
+        <figcaption>In the shop</figcaption>
+      </figure>
+      <figure class="project-lead">
+        <img src="img/grid/field-pipe.webp" alt="A welder kneeling to weld steel pipe laid out on a job site" width="900" height="675" loading="lazy" decoding="async">
+        <figcaption>Pipe on a job site</figcaption>
+      </figure>
+      <figure class="rail">
+        <img src="img/grid/rail-curve.webp" alt="A curved handrail with cable infill along a stone patio" width="500" height="667" loading="lazy" decoding="async">
+        <figcaption>Handrails</figcaption>
+      </figure>
+      <figure class="flange">
+        <img src="img/grid/flange-tint.webp" alt="A stainless pipe welded to a flange, the weld showing straw and violet heat tint" width="506" height="900" loading="lazy" decoding="async">
+        <figcaption>Stainless pipe to flange</figcaption>
+      </figure>
+      <figure>
+        <img src="img/grid/steel-dusk.webp" alt="A steel structure and scaffolding silhouetted against a sunset" width="500" height="500" loading="lazy" decoding="async">
+        <figcaption>Structure</figcaption>
+      </figure>
+      <figure class="barge">
+        <img src="img/grid/barge.webp" alt="A worker on a steel platform over water" width="675" height="900" loading="lazy" decoding="async">
+        <figcaption>On the water</figcaption>
+      </figure>
+    </div>
+    <section class="job-log" aria-labelledby="past-jobs-h">
+      <h3 id="past-jobs-h">Past jobs</h3>
+      <p>From Red Rooster’s photo gallery: Handrails for Wal-Mart. Repair for the Shriners. Historical Downtown Chattanooga. Custom Handrails in new home in North Chattanooga. Jasper Highland Gazebo Handrails.</p>
+      <p>Flat Bed Trailer turned into a bridge.</p>
+      <ul class="job-list">
+        <li>Custom Aluminum Awning</li><li>Aluminum Boat Repair</li><li>Damaged Trailer</li>
+        <li>Commercial and Residential Hand Rails</li><li>Custom Light Bar</li><li>Air Tanks for a Crane</li>
+        <li>F150 Rocker Panels</li><li>Modification to Cylinder Mounting ears</li><li>Repaired Broken Gate</li>
+        <li>Shaft Removal and repair on a Tromell</li><li>Jeep Body Modifications</li><li>Re-weld hinges on Dumpster</li>
+        <li>Repaired broken sign that was ran over</li><li>Stainless Pipe Job</li><li>700 lbs. Winch bumper Conversion</li>
+        <li>Rat Rod Repair</li><li>Heavy Equipment Repair</li><li>Repair Cast Aluminum Mail Box</li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-h">
+    <div class="frame section-split">
+      <div>
+        <h2 id="services-h">Services</h2>
+        <p>Our friendly, experienced staff will help you with any project.</p>
+        <ul class="service-list">
+          <li>Specialty Welding</li><li>Mobile Welding</li><li>Repair Welding</li><li>Pipe Welding</li>
+          <li>Preventative Maintenance</li><li>Stainless Steel Handrails</li><li>Cast Iron Weld Repair</li>
+        </ul>
+        <div class="send">
+          <h3>Not sure if we can fix it?</h3>
+          <p>Send a photo or two, what it is, and where it is. Or call and ask.</p>
+          <div class="actions">
+            <a class="button" href="tel:+14236530995"><span class="icon phone-icon" aria-hidden="true"></span>Call 423-653-0995</a>
+            <a class="text-action" href="mailto:redroosterwelding@gmail.com?subject=Welding%20job&amp;body=Hi%20Red%20Rooster%2C%0A%0AWhat%20it%20is%20and%20what%20needs%20doing%3A%0A%0AWhere%20it%20is%3A%0A%0A(Attach%20a%20photo%20or%20two%20if%20you%20can.)"><span class="icon mail-icon" aria-hidden="true"></span>Email us a photo</a>
+          </div>
+        </div>
+      </div>
+      <img class="service-photo" src="img/work/drum-inside.webp" alt="A welder working inside a large steel assembly, lit by a work light" width="960" height="720" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section class="qualifications" id="qualifications" aria-labelledby="quals-h">
+    <div class="frame section-split">
+      <div class="spec">
+        <h2 id="quals-h">Welding qualifications</h2>
+        <ul>
+          <li><strong>ASME Code in Pipe, Structure and Plate</strong></li>
+          <li><strong>Certifications in G.T.A.W, S.M.A.W, G.M.A.W. and F.C.A.W. Welding</strong> <span>(TIG, stick, MIG and flux-core)</span></li>
+          <li><strong>OSHA 30</strong></li>
+          <li><strong>Fully insured</strong></li>
+        </ul>
+      </div>
+      <img class="detail-photo" src="img/work/stainless-tee.webp" alt="A welded stainless steel pipe tee" width="1200" height="900" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section class="about frame" id="about" aria-labelledby="about-h">
+    <div class="about-inner">
+      <div>
+        <h2 id="about-h">About Red Rooster Welding</h2>
+        <ul>
+          <li>Residential and commercial</li>
+          <li>In business for over 23 years</li>
+        </ul>
+      </div>
+      <div>
+        <blockquote>
+          <p>“Here at Red Rooster Welding, we promise to never unfairly take advantage of someone who needs our services. We pride ourselves on our honesty and integrity and we firmly believe that you’ll see the difference when you choose our company.”</p>
+        </blockquote>
+        <p>We’ve also been family-owned and operated from the start.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="frame">
+      <h2 id="contact-h">Call or email us today for a consultation.</h2>
+      <div class="contact-grid">
+        <div>
+          <h3>Phone</h3>
+          <a class="phone-number" href="tel:+14236530995">423-653-0995</a>
+          <a class="phone-number" href="tel:+17069794382">706-979-4382</a>
+        </div>
+        <div>
+          <h3>Email</h3>
+          <a href="mailto:redroosterwelding@gmail.com">redroosterwelding@gmail.com</a>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <address>316 Bull Dog Drive<br>Rossville, GA 30741</address>
+          <a href="https://www.openstreetmap.org/search?query=316%20Bull%20Dog%20Drive%2C%20Rossville%2C%20GA%2030741">Get directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="frame">
+    <span>Red Rooster Welding · Welding, Repair and Custom Fabrication in Tennessee and Georgia</span>
+    <span>Concept by Merchant’s Web</span>
+  </div>
+</footer>
+</body>
+</html>

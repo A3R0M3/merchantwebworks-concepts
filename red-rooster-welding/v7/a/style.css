@@ -1,0 +1,115 @@
+@font-face{font-family:Ultra;src:url(fonts/ultra-400-latin.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Franklin;src:url(fonts/libre-franklin-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bore:#272321;--silver:#eeece6;--violet:#554755;--brass:#aa9171;--rule:#776858;--pad:clamp(18px,4vw,80px);font-family:Franklin,Arial,sans-serif;color:var(--silver);background:var(--bore);scroll-padding-top:84px;scrollbar-color:var(--brass) var(--bore)}
+*{box-sizing:border-box}
+body,figure,h1,h2,p,ul{margin:0}
+body{line-height:1.5}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.26em}
+a:focus-visible,footer:focus-visible{outline:3px solid #ffe1a8;outline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+::selection{background:#cfbaa1;color:var(--bore)}
+.skip{position:fixed;z-index:10;background:var(--silver);color:var(--bore);padding:12px;left:1rem;top:0;transform:translateY(-120%)}
+.skip:focus{transform:none}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:clamp(12px,3vw,48px);padding:7px var(--pad);background:var(--bore);border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:.8rem;margin-right:auto;line-height:1.15;font-weight:720}
+.brand img{width:54px;height:auto;background:white}
+nav,.actions,.headcall,.dial,.reach a{display:flex;align-items:center}
+nav{gap:2rem}
+header a,.actions a,.details a{display:inline-flex;align-items:center;min-height:44px}
+header a{text-decoration:none;font-size:.88rem}
+header a:hover{text-decoration:underline}
+.headcall{gap:.55rem;font-weight:660;font-variant-numeric:tabular-nums}
+.headcall img{filter:invert(1)}
+.opening{display:grid;grid-template-columns:42% 58%;align-items:center;padding:clamp(20px,2.5vw,44px) var(--pad) clamp(20px,2.8vw,50px)}
+.intro{padding-right:clamp(10px,2.5vw,40px)}
+h1,h2{font-family:Ultra,Georgia,serif;font-weight:400;letter-spacing:-.035em}
+h1{font-size:clamp(37px,4.65vw,86px);line-height:1.025}
+h1 small{display:block;margin-top:.75em;font:500 clamp(1.1rem,1.75vw,2rem)/1.25 Franklin,Arial,sans-serif;letter-spacing:-.025em}
+.intro p{max-width:32ch;margin:clamp(20px,3vw,46px) 0 1.1rem;font-size:clamp(1rem,1.2vw,1.35rem)}
+.actions{flex-wrap:wrap;gap:4px 1.3rem;font-size:.93rem}
+.dial{gap:.55rem;background:var(--silver);color:var(--bore);padding:0 1rem;text-decoration:none;font-weight:660}
+.dial:hover{background:#d9c7ae}
+.quarry{padding:clamp(5px,.7vw,13px) clamp(5px,.7vw,13px) 0;background:var(--violet)}
+.quarry img,.pair img,.plate>img{display:block;width:100%;height:auto}
+figcaption{font-size:.875rem;line-height:1.35}
+.quarry figcaption,.pair figcaption{padding:10px 4px 12px}
+#stage{background:var(--violet);border-block:1px solid var(--brass)}
+.mount{height:clamp(280px,65svh,760px);position:relative;overflow:hidden;display:grid;place-items:center;background:var(--violet)}
+.plate{height:100%;aspect-ratio:9/16;position:relative;transform-origin:45% 52%}
+.plate>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#stage figcaption{display:flex;align-items:center;gap:1.5rem;min-height:66px;padding:10px var(--pad);background:var(--bore);border-top:1px solid var(--brass)}
+#stage h2{font-size:clamp(22px,2.2vw,38px)}
+.register{margin-left:auto;width:90px;height:34px;border-bottom:1px solid var(--brass)}
+.register canvas{display:block;max-width:100%;pointer-events:none}
+#settings,.specs,footer{padding:clamp(48px,7vw,120px) var(--pad)}
+#repair{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:.35em;font-size:clamp(26px,3.5vw,68px);line-height:1.12;margin-bottom:.75em}
+#repair span:first-child{text-align:right;text-wrap:balance}
+#repair i{font:italic 1em Georgia,serif;color:#d2b89b}
+.pair{display:grid;grid-template-columns:1fr 1fr}
+.pair figure{min-width:0}
+.pair img{height:clamp(220px,29vw,540px);object-fit:cover}
+.pair .shop img{object-position:65% center}
+.pair .field img{object-position:center}
+.pair figcaption{border-bottom:1px solid var(--rule)}
+.field figcaption{text-align:right}
+@media(min-width:760px){
+ .pair.moving{position:relative;display:block}
+ .moving .shop{width:66.667%}
+ .moving .field{position:absolute;right:0;top:0;width:50%}
+ .moving .shop figcaption{width:75%}
+}
+.specs{background:var(--silver);color:var(--bore);display:grid;grid-template-columns:1fr 1fr;gap:8vw;padding-block:clamp(40px,5vw,90px)}
+.specs h2{font-size:clamp(24px,2.2vw,40px);margin-bottom:1rem}
+ul{padding:0;list-style:none}
+li{padding:.72em 0;border-top:1px solid #ac9f90;font-size:clamp(1rem,1.25vw,1.3rem)}
+li small{display:block}
+footer h2{font-size:clamp(30px,3.6vw,74px);line-height:1.12;text-wrap:balance}
+.reach,.details{display:flex;align-items:baseline;gap:1rem 3rem;flex-wrap:wrap;border-top:1px solid var(--rule);margin-top:2rem;padding-top:1.25rem}
+.reach a{gap:.6rem;font-size:clamp(1rem,1.5vw,1.5rem);min-height:44px}
+.reach a:first-child{font-size:clamp(24px,3vw,58px);letter-spacing:-.04em;font-weight:550}
+.reach img{filter:invert(1)}
+.details{justify-content:space-between;font-size:.95rem}
+.details address{font-style:normal}
+.details a{display:flex}
+@media(max-width:759px){
+ :root{scroll-padding-top:64px}
+ header{gap:6px;padding-block:5px}
+ .brand{gap:8px;font-size:.9rem;max-width:155px}
+ .brand img{width:40px}
+ nav{display:none}
+ .headcall{font-size:.78rem}
+ .opening{display:block;padding-top:24px}
+ h1{font-size:clamp(38px,10.8vw,70px)}
+ h1 small{margin-top:.5em}
+ .intro p{margin:15px 0 8px}
+ .quarry{margin-top:18px}
+ .mount{height:min(132vw,68svh);min-height:280px}
+ #stage figcaption{gap:10px;min-height:54px}
+ .register{width:52px;height:24px}
+ .register canvas{height:23px!important}
+ #repair{display:block;text-wrap:balance}
+ .pair,.specs{grid-template-columns:1fr;gap:24px}
+ .pair img{height:auto}
+ .field figcaption{text-align:left}
+ .reach,.details{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:360px){.register{display:none}.brand{max-width:135px}.actions{gap:2px 12px}}
+.mount{grid-template:100% / 100%}
+/* Keep the phone's registration mark in a physical gutter beside the print. */
+@media(min-width:361px) and (max-width:759px){
+ #stage{position:relative}
+ .mount{margin-inline:36px}
+ .register{position:absolute;right:4px;top:13%;width:28px;height:14px}
+ .register canvas{height:13px!important}
+}
+#stage h2{padding:8px var(--pad);background:var(--bore);border-bottom:1px solid var(--brass)}
+#stage[data-pinned]{height:calc(100svh - var(--header-height));display:grid;grid-template-rows:auto minmax(0,1fr)}
+#stage[data-pinned] .proof{display:grid;grid-template-rows:minmax(0,1fr) auto}
+#stage[data-pinned] .mount{height:100%}
+.contact-heading{display:flex;align-items:center;gap:clamp(20px,3vw,54px)}
+.contact-heading img{display:block;width:clamp(108px,12vw,160px);height:auto;padding:6px;background:white}
+@media(max-width:759px){.contact-heading{align-items:start;flex-direction:column}}
+@media(prefers-reduced-motion:no-preference){
+ .quarry{animation:set-print 850ms cubic-bezier(.23,1,.32,1) both;transform-origin:42% 65%}
+ @keyframes set-print{from{transform:translateY(9px) rotate(-1.4deg) scale(.985)}to{transform:none}}
+}

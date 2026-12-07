@@ -1,0 +1,232 @@
+[
+  {
+    "path": "fonts/LICENSE-Ultra.txt",
+    "creator": "Brian J. Bonislawsky DBA Astigmatic (AOETI), copyright 2010",
+    "origin": "Local fonts/ultra-400-latin.woff2 embedded notices; SPDX Apache-2.0 license text",
+    "license_or_permission": "Apache License 2.0",
+    "date": "2026-12-07",
+    "attribution": "Brian J. Bonislawsky DBA Astigmatic (AOETI), copyright 2010",
+    "edits": "None",
+    "transfer_restrictions": "Retain accompanying license and notices"
+  },
+  {
+    "path": "fonts/OFL-Libre-Franklin.txt",
+    "creator": "The Libre Franklin Project Authors",
+    "origin": "Local fonts; github.com/googlefonts/Libre-Franklin",
+    "license_or_permission": "SIL Open Font License 1.1",
+    "date": "2026-12-07",
+    "attribution": "Copyright 2020 The Libre Franklin Project Authors",
+    "edits": "None",
+    "transfer_restrictions": "Retain accompanying license and notices"
+  },
+  {
+    "path": "fonts/libre-franklin-latin.woff2",
+    "creator": "The Libre Franklin Project Authors",
+    "origin": "Local fonts; github.com/googlefonts/Libre-Franklin",
+    "license_or_permission": "SIL Open Font License 1.1",
+    "date": "2026-12-07",
+    "attribution": "Copyright 2020 The Libre Franklin Project Authors",
+    "edits": "None",
+    "transfer_restrictions": "Retain accompanying license and notices"
+  },
+  {
+    "path": "fonts/ultra-400-latin.woff2",
+    "creator": "Brian J. Bonislawsky DBA Astigmatic (AOETI), copyright 2010",
+    "origin": "Local fonts/ultra-400-latin.woff2 embedded notices; SPDX Apache-2.0 license text",
+    "license_or_permission": "Apache License 2.0",
+    "date": "2026-12-07",
+    "attribution": "Brian J. Bonislawsky DBA Astigmatic (AOETI), copyright 2010",
+    "edits": "None",
+    "transfer_restrictions": "Retain accompanying license and notices"
+  },
+  {
+    "path": "icons/LICENSE-Lucide.txt",
+    "creator": "Lucide contributors and Feather contributors",
+    "origin": "Local icons, lucide-static v1.88.0",
+    "license_or_permission": "ISC and MIT, per LICENSE-Lucide.txt",
+    "date": "2026-12-07",
+    "attribution": "See icons/LICENSE-Lucide.txt",
+    "edits": "None",
+    "transfer_restrictions": "Retain accompanying license and notices"
+  },
+  {
+    "path": "icons/mail.svg",
+    "creator": "Lucide contributors and Feather contributors",
+    "origin": "Local icons, lucide-static v1.88.0",
+    "license_or_permission": "ISC and MIT, per LICENSE-Lucide.txt",
+    "date": "2026-12-07",
+    "attribution": "See icons/LICENSE-Lucide.txt",
+    "edits": "None",
+    "transfer_restrictions": "Retain accompanying license and notices"
+  },
+  {
+    "path": "icons/phone.svg",
+    "creator": "Lucide contributors and Feather contributors",
+    "origin": "Local icons, lucide-static v1.88.0",
+    "license_or_permission": "ISC and MIT, per LICENSE-Lucide.txt",
+    "date": "2026-12-07",
+    "attribution": "See icons/LICENSE-Lucide.txt",
+    "edits": "None",
+    "transfer_restrictions": "Retain accompanying license and notices"
+  },
+  {
+    "path": "img/badge.webp",
+    "creator": "Red Rooster Welding (source shop); photographer unconfirmed",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image, source/their-images/img16.jpg",
+    "license_or_permission": "Local pitch concept only",
+    "date": "2026-12-07",
+    "attribution": "Red Rooster Welding",
+    "edits": "Resized to 160 px wide; WebP re-encoded.",
+    "transfer_restrictions": "Owner and subject permissions required before external sharing or public use."
+  },
+  {
+    "path": "img/flange-tint.webp",
+    "creator": "Red Rooster Welding (source shop); photographer unconfirmed",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image, source/their-images/img25.jpg",
+    "license_or_permission": "Local pitch concept only",
+    "date": "2026-12-07",
+    "attribution": "Red Rooster Welding",
+    "edits": "Existing WebP rendition copied intact.",
+    "transfer_restrictions": "Owner and subject permissions required before external sharing or public use."
+  },
+  {
+    "path": "img/quarry-field-800.webp",
+    "creator": "Red Rooster Welding (source shop); photographer unconfirmed",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image, source/their-images/img10.jpg",
+    "license_or_permission": "Local pitch concept only",
+    "date": "2026-12-07",
+    "attribution": "Red Rooster Welding",
+    "edits": "Resized from the original to 800 pixels wide and encoded as WebP.",
+    "transfer_restrictions": "Owner and subject permissions required before external sharing or public use."
+  },
+  {
+    "path": "img/shop-cutting.webp",
+    "creator": "Red Rooster Welding (source shop); photographer unconfirmed",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image, source/their-images/img23.jpg",
+    "license_or_permission": "Local pitch concept only",
+    "date": "2026-12-07",
+    "attribution": "Red Rooster Welding",
+    "edits": "Resized to 900 px wide; WebP re-encoded.",
+    "transfer_restrictions": "Owner and subject permissions required before external sharing or public use."
+  },
+  {
+    "path": "vendor/LICENSE-Lenis.txt",
+    "creator": "darkroom.engineering",
+    "origin": "Offline kit/js/trial/lenis, npm lenis@1.3.30",
+    "license_or_permission": "MIT",
+    "date": "2026-12-07",
+    "attribution": "Copyright (c) 2024 darkroom.engineering",
+    "edits": "None",
+    "transfer_restrictions": "Retain accompanying license and notices"
+  },
+  {
+    "path": "vendor/LICENSE-gsap-standard.txt",
+    "creator": "GreenSock",
+    "origin": "Offline kit/js/gsap",
+    "license_or_permission": "Standard No Charge GSAP License (supplied kit notice)",
+    "date": "2026-12-07",
+    "attribution": "Retain GSAP notices",
+    "edits": "None",
+    "transfer_restrictions": "See vendor/LICENSE-gsap-standard.txt for permitted distribution"
+  },
+  {
+    "path": "vendor/ScrollTrigger.min.js",
+    "creator": "GreenSock",
+    "origin": "Offline kit/js/gsap",
+    "license_or_permission": "Standard No Charge GSAP License (supplied kit notice)",
+    "date": "2026-12-07",
+    "attribution": "Retain GSAP notices",
+    "edits": "None",
+    "transfer_restrictions": "See vendor/LICENSE-gsap-standard.txt for permitted distribution"
+  },
+  {
+    "path": "vendor/gsap.min.js",
+    "creator": "GreenSock",
+    "origin": "Offline kit/js/gsap",
+    "license_or_permission": "Standard No Charge GSAP License (supplied kit notice)",
+    "date": "2026-12-07",
+    "attribution": "Retain GSAP notices",
+    "edits": "None",
+    "transfer_restrictions": "See vendor/LICENSE-gsap-standard.txt for permitted distribution"
+  },
+  {
+    "path": "vendor/lenis.min.js",
+    "creator": "darkroom.engineering",
+    "origin": "Offline kit/js/trial/lenis, npm lenis@1.3.30",
+    "license_or_permission": "MIT",
+    "date": "2026-12-07",
+    "attribution": "Copyright (c) 2024 darkroom.engineering",
+    "edits": "None",
+    "transfer_restrictions": "Retain accompanying license and notices"
+  },
+  {
+    "path": "vendor/ogl/package.json",
+    "creator": "Nathan Gordon and OGL contributors",
+    "origin": "Offline kit/js/trial/ogl, npm ogl@1.0.11",
+    "license_or_permission": "Unlicense (package.json)",
+    "date": "2026-12-07",
+    "attribution": "None required",
+    "edits": "None",
+    "transfer_restrictions": "None"
+  },
+  {
+    "path": "vendor/ogl/src/core/Program.js",
+    "creator": "Nathan Gordon and OGL contributors",
+    "origin": "Offline kit/js/trial/ogl, npm ogl@1.0.11",
+    "license_or_permission": "Unlicense (package.json)",
+    "date": "2026-12-07",
+    "attribution": "None required",
+    "edits": "None",
+    "transfer_restrictions": "None"
+  },
+  {
+    "path": "vendor/ogl/src/core/Renderer.js",
+    "creator": "Nathan Gordon and OGL contributors",
+    "origin": "Offline kit/js/trial/ogl, npm ogl@1.0.11",
+    "license_or_permission": "Unlicense (package.json)",
+    "date": "2026-12-07",
+    "attribution": "None required",
+    "edits": "None",
+    "transfer_restrictions": "None"
+  },
+  {
+    "path": "vendor/ogl/src/math/Vec3.js",
+    "creator": "Nathan Gordon and OGL contributors",
+    "origin": "Offline kit/js/trial/ogl, npm ogl@1.0.11",
+    "license_or_permission": "Unlicense (package.json)",
+    "date": "2026-12-07",
+    "attribution": "None required",
+    "edits": "None",
+    "transfer_restrictions": "None"
+  },
+  {
+    "path": "vendor/ogl/src/math/functions/Vec3Func.js",
+    "creator": "Nathan Gordon and OGL contributors",
+    "origin": "Offline kit/js/trial/ogl, npm ogl@1.0.11",
+    "license_or_permission": "Unlicense (package.json)",
+    "date": "2026-12-07",
+    "attribution": "None required",
+    "edits": "None",
+    "transfer_restrictions": "None"
+  },
+  {
+    "path": "img/quarry-field-640.webp",
+    "creator": "Red Rooster Welding (source shop); photographer unconfirmed",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image, source/their-images/img10.jpg",
+    "license_or_permission": "Local pitch concept only",
+    "date": "2026-12-07",
+    "attribution": "Red Rooster Welding",
+    "edits": "Resized from the original to 640 pixels wide and encoded as WebP.",
+    "transfer_restrictions": "Owner and subject permissions required before external sharing or public use."
+  },
+  {
+    "path": "img/field-stick.webp",
+    "creator": "Red Rooster Welding (source shop); photographer unconfirmed",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image, source/their-images/img7.jpg",
+    "license_or_permission": "Local pitch concept only",
+    "date": "2026-12-07",
+    "attribution": "Red Rooster Welding",
+    "edits": "Resized to 900 pixels wide and encoded as WebP.",
+    "transfer_restrictions": "Owner and subject permissions required before external sharing or public use."
+  }
+]
