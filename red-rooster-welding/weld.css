@@ -170,3 +170,6 @@ footer .frame { display: flex; flex-wrap: wrap; justify-content: space-between; 
   .button { transition: none; }
   .button:hover, .button:active { transform: none; }
 }
+
+/* owner: no shop sound */
+.sound,.sound-status{display:none!important}
