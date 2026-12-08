@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#eeefeb">
+  <meta name="description" content="Welding, fabrication and repair in Tennessee and Georgia.">
+  <title>Red Rooster Welding · Welding, fabrication and repair</title>
+  <link rel="icon" href="img/badge-160.webp">
+  <link rel="preload" href="fonts/oswald-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="img/quarry-field-800.webp"
+    imagesrcset="img/quarry-field-800.webp 800w, img/quarry-field.webp 1400w"
+    imagesizes="(min-width: 1490px) 1020px, (min-width: 1100px) 69vw, (min-width: 1041px) 61vw, (min-width: 840px) 54vw, 92vw">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script defer src="vendor/gsap.min.js"></script>
+  <script defer src="vendor/ScrollTrigger.min.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a class="brand" href="#main">
+        <span class="badge-seal" aria-hidden="true">
+          <img src="img/badge-160.webp" width="160" height="167" alt="">
+        </span>
+        <span>Red Rooster<br>Welding</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#work">Our work</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-call phone" href="tel:+14236530995" aria-label="Call 423-653-0995">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none"
+          stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 3H5a2 2 0 0 0-2 2c0 8.8 7.2 16 16 16a2 2 0 0 0 2-2v-3l-5-2-1.5 2.3a13 13 0 0 1-6.8-6.8L10 8Z"/>
+        </svg>
+        423-653-0995
+      </a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero frame" aria-labelledby="hero-heading" data-call-hero>
+      <div class="hero-panel">
+        <h1 id="hero-heading">
+          <span class="hero-line"><span>Welding,</span></span>
+          <span class="hero-line"><span>fabrication</span></span>
+          <span class="hero-line"><span>and repair</span></span>
+        </h1>
+        <p class="hero-copy">in Tennessee and Georgia.</p>
+        <div class="hero-actions">
+          <a class="call-button phone" href="tel:+14236530995">Call 423-653-0995</a>
+          <a class="email-action" href="mailto:redroosterwelding@gmail.com">Email us a photo</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="img/quarry-field-800.webp"
+          srcset="img/quarry-field-800.webp 800w, img/quarry-field.webp 1400w"
+          sizes="(min-width: 1490px) 1020px, (min-width: 1100px) 69vw, (min-width: 1041px) 61vw, (min-width: 840px) 54vw, 92vw"
+          width="800" height="600" fetchpriority="high"
+          alt="A Red Rooster worker beside a quarry crusher, with the service truck parked alongside">
+        <figcaption>In the field at a quarry</figcaption>
+      </figure>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-heading">
+      <div class="frame weld-stage">
+        <div class="weld-frame" data-weld-frame>
+          <div class="weld-plane">
+            <img src="img/flange-detail.webp" width="720" height="720"
+              srcset="img/flange-detail-480.webp 480w, img/flange-detail.webp 720w"
+              sizes="(max-width: 680px) 100vw, (max-width: 839px) 50vw, min(80svh, 58vw, 832px)"
+              alt="A stainless pipe welded onto a round flange, with straw and violet heat tint along the bead"
+              decoding="async">
+            <svg class="weld-overlay" viewBox="0 0 360 360" aria-hidden="true" focusable="false">
+              <defs>
+                <filter id="weld-heat" x="-18%" y="-20%" width="136%" height="140%">
+                  <feGaussianBlur stdDeviation="3.3"/>
+                </filter>
+                <path id="weld-bead"
+                  d="M44 134 C36 152 35 173 42 198 C52 237 92 268 139 275 C188 287 241 265 269 226 C289 199 293 159 277 131"/>
+                <radialGradient id="weld-bloom">
+                  <stop stop-color="#fff9e6"/>
+                  <stop offset=".22" stop-color="#ffd17c" stop-opacity=".95"/>
+                  <stop offset=".52" stop-color="#fa6832" stop-opacity=".58"/>
+                  <stop offset="1" stop-color="#fa6832" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <g fill="none" stroke-linecap="round">
+                <use href="#weld-bead" data-heat-trail=".48" stroke="#7558e8" stroke-width="17" opacity=".8" filter="url(#weld-heat)"/>
+                <use href="#weld-bead" data-heat-trail=".40" stroke="#a69bff" stroke-width="5" opacity=".65"/>
+                <use href="#weld-bead" data-heat-trail=".24" stroke="#ee628c" stroke-width="11" opacity=".88" filter="url(#weld-heat)"/>
+                <use href="#weld-bead" data-heat-trail=".13" stroke="#ff873f" stroke-width="8" opacity=".88"/>
+                <use href="#weld-bead" data-heat-trail=".065" stroke="#ffce80" stroke-width="4"/>
+              </g>
+              <g class="weld-tip">
+                <ellipse rx="24" ry="23" fill="url(#weld-bloom)"/>
+                <ellipse rx="4" ry="7" fill="#fff9ec"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="weld-caption seam-top">
+          <h2 id="work-heading">Stainless pipe<br class="wide-break"> to flange</h2>
+          <p>Straw and violet heat tint along the weld.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="settings" aria-labelledby="settings-heading">
+      <div class="settings-intro">
+        <div class="frame">
+          <h2 id="settings-heading">In the shop or in the field</h2>
+          <p>Repairs can be done in our shop or in the field.</p>
+        </div>
+      </div>
+      <div class="photo-pair">
+        <figure data-photo-reveal>
+          <div class="photo-frame" data-photo-frame>
+            <img src="img/shop-cutting.webp" width="1200" height="675" data-photo-media
+              srcset="img/shop-cutting-640.webp 640w, img/shop-cutting.webp 1200w"
+              sizes="(max-width: 680px) 100vw, 55vw"
+              alt="A worker cutting steel in the shop, with sparks fanning out across the floor"
+              loading="lazy" decoding="async">
+          </div>
+          <figcaption>Cutting steel</figcaption>
+        </figure>
+        <figure>
+          <div class="photo-frame">
+            <img src="img/field-stick.webp" width="1400" height="788"
+              srcset="img/field-stick-640.webp 640w, img/field-stick.webp 1400w"
+              sizes="(max-width: 680px) 100vw, 45vw"
+              alt="A welder in a blue jacket working on steel pipe outdoors"
+              loading="lazy" decoding="async">
+          </div>
+          <figcaption>Welding pipe in the field</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="portfolio frame" aria-labelledby="past-jobs-heading">
+      <div class="section-intro">
+        <h2 id="past-jobs-heading">Past jobs</h2>
+        <p>Not only do we weld our own projects but much of our welding services are repairs of existing items.</p>
+      </div>
+      <div class="job-groups" data-call-gallery>
+        <section class="job-group job-rails" aria-labelledby="rails-heading">
+          <h3 id="rails-heading">Rails &amp; gates</h3>
+          <figure>
+            <div class="photo-frame">
+              <img src="img/rail-curve.webp" width="500" height="667"
+                alt="A curved handrail with cable infill along a stone patio" loading="lazy" decoding="async">
+            </div>
+            <figcaption>Handrails</figcaption>
+          </figure>
+          <ul class="job-list">
+            <li>Commercial and Residential Hand Rails</li>
+            <li>Repaired Broken Gate</li>
+          </ul>
+        </section>
+        <section class="job-group job-vehicles" aria-labelledby="vehicles-heading">
+          <h3 id="vehicles-heading">Trailers &amp; vehicles</h3>
+          <figure>
+            <div class="photo-frame">
+              <img src="img/barge.webp" width="768" height="1024"
+                alt="A worker on a steel platform over water" loading="lazy" decoding="async">
+            </div>
+            <figcaption>On the water</figcaption>
+          </figure>
+          <ul class="job-list">
+            <li>Flat Bed Trailer turned into a bridge.</li>
+            <li>Damaged Trailer</li>
+            <li>Aluminum Boat Repair</li>
+            <li>Custom Light Bar</li>
+            <li>F150 Rocker Panels</li>
+            <li>Jeep Body Modifications</li>
+            <li>700 lbs. Winch bumper Conversion</li>
+            <li>Rat Rod Repair</li>
+          </ul>
+        </section>
+        <section class="job-group job-equipment" aria-labelledby="equipment-heading">
+          <h3 id="equipment-heading">Equipment &amp; industrial</h3>
+          <figure>
+            <div class="photo-frame">
+              <img src="img/equipment-weld.webp" width="900" height="442"
+                alt="Welded seams on a yellow steel assembly" loading="lazy" decoding="async">
+            </div>
+            <figcaption>Equipment &amp; industrial</figcaption>
+          </figure>
+          <ul class="job-list">
+            <li>Air Tanks for a Crane</li>
+            <li>Modification to Cylinder Mounting ears</li>
+            <li>Shaft Removal and repair on a Tromell</li>
+            <li>Stainless Pipe Job</li>
+            <li>Heavy Equipment Repair</li>
+          </ul>
+        </section>
+        <section class="job-group job-town" aria-labelledby="town-heading">
+          <h3 id="town-heading">Repairs around the home and town</h3>
+          <figure>
+            <div class="photo-frame">
+              <img src="img/waterfront-rails.webp" width="599" height="236"
+                alt="Metal railings beside a waterfront walkway" loading="lazy" decoding="async">
+            </div>
+            <figcaption>Handrails</figcaption>
+          </figure>
+          <ul class="job-list">
+            <li>Custom Aluminum Awning</li>
+            <li>Re-weld hinges on Dumpster</li>
+            <li>Repaired broken sign that was ran over</li>
+            <li>Repair Cast Aluminum Mail Box</li>
+          </ul>
+        </section>
+      </div>
+      <div class="gallery-jobs seam-top">
+        <h3>From Red Rooster’s photo gallery</h3>
+        <ul>
+          <li>Handrails for Wal-Mart.</li>
+          <li>Repair for the Shriners.</li>
+          <li>Historical Downtown Chattanooga.</li>
+          <li>Custom Handrails in new home in North Chattanooga.</li>
+          <li>Jasper Highland Gazebo Handrails.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="details">
+      <div class="frame details-inner">
+        <section id="services" aria-labelledby="services-heading">
+          <h2 id="services-heading">Services</h2>
+          <p>Our friendly, experienced staff will help you with any project.</p>
+          <ul class="detail-list">
+            <li>Specialty Welding</li>
+            <li>Mobile Welding</li>
+            <li>Repair Welding</li>
+            <li>Pipe Welding</li>
+            <li>Preventative Maintenance</li>
+            <li>Stainless Steel Handrails</li>
+            <li>Cast Iron Weld Repair</li>
+          </ul>
+        </section>
+        <section class="qualifications" aria-labelledby="qualifications-heading">
+          <h2 id="qualifications-heading">Welding qualifications</h2>
+          <ul class="detail-list">
+            <li>ASME Code in Pipe, Structure and Plate</li>
+            <li>Certifications in G.T.A.W, S.M.A.W, G.M.A.W. and F.C.A.W. Welding
+              <span class="list-note">(TIG, stick, MIG and flux-core)</span>
+            </li>
+            <li>OSHA 30</li>
+            <li>Fully insured</li>
+          </ul>
+        </section>
+        <div class="send-photo seam-top">
+          <div>
+            <h3>Not sure if we can fix it?</h3>
+            <p>Send a photo or two, what it is, and where it is. Or call and ask.</p>
+          </div>
+          <a class="send-button" href="mailto:redroosterwelding@gmail.com">Email us a photo</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="about" aria-labelledby="about-heading">
+      <div class="frame">
+        <div class="about-intro">
+          <h2 id="about-heading">About Red Rooster Welding</h2>
+          <ul>
+            <li>Residential and commercial</li>
+            <li>In business for over 23 years</li>
+          </ul>
+          <p>We’ve also been family-owned and operated from the start.</p>
+        </div>
+        <div class="promise seam-top">
+          <blockquote>
+            <p>“Here at Red Rooster Welding, we promise to never unfairly take advantage of someone who needs our services. We pride ourselves on our honesty and integrity and we firmly believe that you’ll see the difference when you choose our company.”</p>
+          </blockquote>
+          <div class="badge-seal promise-seal">
+            <img src="img/badge.webp" width="520" height="544"
+              srcset="img/badge-160.webp 160w, img/badge.webp 520w"
+              sizes="(max-width: 680px) 100px, (max-width: 1430px) 13vw, 172px"
+              loading="lazy" alt="Red Rooster Welding and Fabrication">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-heading" data-call-contact>
+      <div class="frame">
+        <h2 id="contact-heading" class="contact-heading">Call or email us today<br>for a consultation.</h2>
+        <div class="contact-grid">
+          <div class="contact-phone">
+            <h3>Phone</h3>
+            <a class="phone" href="tel:+14236530995">423-653-0995</a>
+            <a class="phone" href="tel:+17069794382">706-979-4382</a>
+          </div>
+          <div>
+            <h3>Email</h3>
+            <a class="contact-email" href="mailto:redroosterwelding@gmail.com">redroosterwelding@gmail.com</a>
+          </div>
+          <div>
+            <h3>Shop</h3>
+            <address>316 Bull Dog Drive<br>Rossville, GA 30741</address>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <nav class="call-bar" aria-label="Quick contact" data-call-bar hidden>
+    <a href="tel:+14236530995" aria-label="Call 423-653-0995">Call</a>
+    <a href="mailto:redroosterwelding@gmail.com">Email</a>
+  </nav>
+</body>
+</html>

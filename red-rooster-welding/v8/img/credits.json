@@ -1,0 +1,80 @@
+{
+  "badge-160.webp": {
+    "source": "source/their-images/img16.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use",
+    "edit": "Resized to 160 px wide"
+  },
+  "badge.webp": {
+    "source": "source/their-images/img16.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use"
+  },
+  "barge.webp": {
+    "source": "source/their-images/img26.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use"
+  },
+  "equipment-weld.webp": {
+    "source": "source/their-images/img4.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use",
+    "edit": "Upper photograph cropped from the original two-photo image and resized to 900 px wide"
+  },
+  "field-stick-640.webp": {
+    "source": "source/their-images/img7.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use",
+    "edit": "Resized to 640 px wide"
+  },
+  "field-stick.webp": {
+    "source": "source/their-images/img7.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use"
+  },
+  "flange-detail-480.webp": {
+    "source": "source/their-images/img25.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use",
+    "edit": "720 x 720 crop from flange-tint.webp; resized to 480 px wide"
+  },
+  "flange-detail.webp": {
+    "source": "source/their-images/img25.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use",
+    "edit": "720 x 720 crop from flange-tint.webp"
+  },
+  "quarry-field-800.webp": {
+    "source": "source/their-images/img10.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use"
+  },
+  "quarry-field.webp": {
+    "source": "source/their-images/img10.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use"
+  },
+  "rail-curve.webp": {
+    "source": "source/their-images/img13.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use",
+    "edit": "Single upper-right panel cropped from the supplied handrails collage"
+  },
+  "shop-cutting-640.webp": {
+    "source": "source/their-images/img23.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use",
+    "edit": "Resized to 640 px wide"
+  },
+  "shop-cutting.webp": {
+    "source": "source/their-images/img23.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use"
+  },
+  "waterfront-rails.webp": {
+    "source": "source/their-images/img27.jpg",
+    "origin": "redroosterwelding.com (nebula.wsimg.com), Red Rooster Welding's own image",
+    "use": "pitch concept only; ask the owners before any public use",
+    "edit": "Converted to WebP at the original dimensions"
+  }
+}
