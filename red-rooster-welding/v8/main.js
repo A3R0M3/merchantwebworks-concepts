@@ -114,6 +114,63 @@
     observer.observe(frame);
   }
 
+  function initSectionNav() {
+    const root = document.documentElement;
+    const header = document.querySelector('.site-header');
+    const links = Array.from(header.querySelectorAll('.site-nav a'), link => ({
+      link,
+      section: document.getElementById(link.hash.slice(1)),
+    })).reverse();
+    let current;
+    let anchorOffset;
+    let frame = 0;
+
+    function update() {
+      frame = 0;
+      const offset = Math.ceil(header.getBoundingClientRect().bottom) + 12;
+      if (offset !== anchorOffset) {
+        root.style.setProperty('--anchor-offset', offset + 'px');
+        anchorOffset = offset;
+      }
+
+      const viewport = root.clientHeight;
+      const maxScroll = root.scrollHeight - viewport;
+      const atBottom = window.scrollY > 0 && maxScroll - window.scrollY <= 2;
+      const anchored = links.find(({ link }) => link.hash === location.hash);
+
+      // Short sections near the end can share a clamped anchor position.
+      const clampedAnchor = atBottom && anchored &&
+        anchored.section.getBoundingClientRect().top >= offset - 2;
+      const next = atBottom ? (clampedAnchor ? anchored : links[0]) : links.find(({ section }) => {
+          const top = section.getBoundingClientRect().top;
+          const threshold = top + window.scrollY > maxScroll + offset
+            ? Math.max(offset, viewport * .45) : offset;
+          return top <= threshold + 2;
+        });
+
+      if (next === current) return;
+      current?.link.removeAttribute('aria-current');
+      next?.link.setAttribute('aria-current', 'location');
+      current = next;
+    }
+
+    function schedule() {
+      if (!frame) frame = requestAnimationFrame(update);
+    }
+
+    root.classList.add('has-section-nav');
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
+    window.addEventListener('hashchange', schedule);
+    window.addEventListener('pageshow', schedule);
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(schedule);
+      observer.observe(header);
+      observer.observe(document.querySelector('main'));
+    }
+    update();
+  }
+
   function initStickyCallBar() {
     const bar = document.querySelector('[data-call-bar]');
     const hero = document.querySelector('[data-call-hero]');
@@ -169,6 +226,7 @@
     update();
   }
 
+  initSectionNav();
   initStickyCallBar();
   initWeldPass();
   initPhotoReveal();

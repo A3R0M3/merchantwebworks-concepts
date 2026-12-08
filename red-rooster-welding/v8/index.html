@@ -28,11 +28,6 @@
         </span>
         <span>Red Rooster<br>Welding</span>
       </a>
-      <nav class="site-nav" aria-label="Main">
-        <a href="#work">Our work</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-      </nav>
       <a class="header-call phone" href="tel:+14236530995" aria-label="Call 423-653-0995">
         <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none"
           stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
@@ -40,6 +35,12 @@
         </svg>
         423-653-0995
       </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
   </header>
 
@@ -67,13 +68,49 @@
       </figure>
     </section>
 
-    <section class="work" id="work" aria-labelledby="work-heading">
+    <section class="details" id="services" aria-labelledby="services-heading" tabindex="-1">
+      <div class="frame details-inner">
+        <div>
+          <h2 id="services-heading">Services</h2>
+          <p>From broken gates to heavy equipment, tell us what you need welded, built or repaired.</p>
+          <ul class="detail-list">
+            <li>Specialty Welding</li>
+            <li>Mobile Welding</li>
+            <li>Repair Welding</li>
+            <li>Pipe Welding</li>
+            <li>Preventative Maintenance</li>
+            <li>Stainless Steel Handrails</li>
+            <li>Cast Iron Weld Repair</li>
+          </ul>
+        </div>
+        <section class="qualifications" aria-labelledby="qualifications-heading">
+          <h3 id="qualifications-heading">Welding qualifications</h3>
+          <ul class="detail-list">
+            <li>ASME Code in Pipe, Structure and Plate</li>
+            <li>Certifications in G.T.A.W, S.M.A.W, G.M.A.W. and F.C.A.W. Welding
+              <span class="list-note">(TIG, stick, MIG and flux-core)</span>
+            </li>
+            <li>OSHA 30</li>
+            <li>Fully insured</li>
+          </ul>
+        </section>
+        <div class="send-photo seam-top">
+          <div>
+            <h3>Show us what needs welding</h3>
+            <p>Email a photo or two and tell us what it is and where it is. You can also call to talk it through.</p>
+          </div>
+          <a class="send-button" href="mailto:redroosterwelding@gmail.com">Email us a photo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-heading" tabindex="-1">
       <div class="frame weld-stage">
         <div class="weld-frame" data-weld-frame>
           <div class="weld-plane">
             <img src="img/flange-detail.webp" width="720" height="720"
               srcset="img/flange-detail-480.webp 480w, img/flange-detail.webp 720w"
-              sizes="(max-width: 680px) 100vw, (max-width: 839px) 50vw, min(80svh, 58vw, 832px)"
+              sizes="(max-width: 680px) 100vw, (max-width: 839px) 50vw, min(66svh, 49vw, 672px)"
               alt="A stainless pipe welded onto a round flange, with straw and violet heat tint along the bead"
               decoding="async">
             <svg class="weld-overlay" viewBox="0 0 360 360" aria-hidden="true" focusable="false">
@@ -105,7 +142,7 @@
           </div>
         </div>
         <div class="weld-caption seam-top">
-          <h2 id="work-heading">Stainless pipe<br class="wide-break"> to flange</h2>
+          <h2 id="work-heading">Stainless pipe to flange</h2>
           <p>Straw and violet heat tint along the weld.</p>
         </div>
       </div>
@@ -114,8 +151,7 @@
     <section class="settings" aria-labelledby="settings-heading">
       <div class="settings-intro">
         <div class="frame">
-          <h2 id="settings-heading">In the shop or in the field</h2>
-          <p>Repairs can be done in our shop or in the field.</p>
+          <h2 id="settings-heading">Repairs in the shop or in the field</h2>
         </div>
       </div>
       <div class="photo-pair">
@@ -145,7 +181,7 @@
     <section class="portfolio frame" aria-labelledby="past-jobs-heading">
       <div class="section-intro">
         <h2 id="past-jobs-heading">Past jobs</h2>
-        <p>Not only do we weld our own projects but much of our welding services are repairs of existing items.</p>
+        <p>We build new pieces and spend much of our time repairing what’s already there. Here’s a look at both.</p>
       </div>
       <div class="job-groups" data-call-gallery>
         <section class="job-group job-rails" aria-labelledby="rails-heading">
@@ -158,8 +194,8 @@
             <figcaption>Handrails</figcaption>
           </figure>
           <ul class="job-list">
-            <li>Commercial and Residential Hand Rails</li>
-            <li>Repaired Broken Gate</li>
+            <li>Commercial and residential handrails</li>
+            <li>Broken gate repair</li>
           </ul>
         </section>
         <section class="job-group job-vehicles" aria-labelledby="vehicles-heading">
@@ -172,14 +208,14 @@
             <figcaption>On the water</figcaption>
           </figure>
           <ul class="job-list">
-            <li>Flat Bed Trailer turned into a bridge.</li>
-            <li>Damaged Trailer</li>
-            <li>Aluminum Boat Repair</li>
-            <li>Custom Light Bar</li>
-            <li>F150 Rocker Panels</li>
-            <li>Jeep Body Modifications</li>
-            <li>700 lbs. Winch bumper Conversion</li>
-            <li>Rat Rod Repair</li>
+            <li>Flatbed trailer converted into a bridge</li>
+            <li>Damaged trailer</li>
+            <li>Aluminum boat repair</li>
+            <li>Custom light bar</li>
+            <li>F150 rocker panels</li>
+            <li>Jeep body modifications</li>
+            <li>700 lb. winch bumper conversion</li>
+            <li>Rat rod repair</li>
           </ul>
         </section>
         <section class="job-group job-equipment" aria-labelledby="equipment-heading">
@@ -192,11 +228,11 @@
             <figcaption>Equipment &amp; industrial</figcaption>
           </figure>
           <ul class="job-list">
-            <li>Air Tanks for a Crane</li>
-            <li>Modification to Cylinder Mounting ears</li>
-            <li>Shaft Removal and repair on a Tromell</li>
-            <li>Stainless Pipe Job</li>
-            <li>Heavy Equipment Repair</li>
+            <li>Air tanks for a crane</li>
+            <li>Modified cylinder mounting ears</li>
+            <li>Trommel shaft removal and repair</li>
+            <li>Stainless pipe work</li>
+            <li>Heavy equipment repair</li>
           </ul>
         </section>
         <section class="job-group job-town" aria-labelledby="town-heading">
@@ -209,10 +245,10 @@
             <figcaption>Handrails</figcaption>
           </figure>
           <ul class="job-list">
-            <li>Custom Aluminum Awning</li>
-            <li>Re-weld hinges on Dumpster</li>
-            <li>Repaired broken sign that was ran over</li>
-            <li>Repair Cast Aluminum Mail Box</li>
+            <li>Custom aluminum awning</li>
+            <li>Rewelded dumpster hinges</li>
+            <li>Repaired a sign that had been run over</li>
+            <li>Cast aluminum mailbox repair</li>
           </ul>
         </section>
       </div>
@@ -222,75 +258,39 @@
           <li>Handrails for Wal-Mart.</li>
           <li>Repair for the Shriners.</li>
           <li>Historical Downtown Chattanooga.</li>
-          <li>Custom Handrails in new home in North Chattanooga.</li>
+          <li>Custom handrails for a new home in North Chattanooga.</li>
           <li>Jasper Highland Gazebo Handrails.</li>
         </ul>
       </div>
     </section>
 
-    <div class="details">
-      <div class="frame details-inner">
-        <section id="services" aria-labelledby="services-heading">
-          <h2 id="services-heading">Services</h2>
-          <p>Our friendly, experienced staff will help you with any project.</p>
-          <ul class="detail-list">
-            <li>Specialty Welding</li>
-            <li>Mobile Welding</li>
-            <li>Repair Welding</li>
-            <li>Pipe Welding</li>
-            <li>Preventative Maintenance</li>
-            <li>Stainless Steel Handrails</li>
-            <li>Cast Iron Weld Repair</li>
-          </ul>
-        </section>
-        <section class="qualifications" aria-labelledby="qualifications-heading">
-          <h2 id="qualifications-heading">Welding qualifications</h2>
-          <ul class="detail-list">
-            <li>ASME Code in Pipe, Structure and Plate</li>
-            <li>Certifications in G.T.A.W, S.M.A.W, G.M.A.W. and F.C.A.W. Welding
-              <span class="list-note">(TIG, stick, MIG and flux-core)</span>
-            </li>
-            <li>OSHA 30</li>
-            <li>Fully insured</li>
-          </ul>
-        </section>
-        <div class="send-photo seam-top">
-          <div>
-            <h3>Not sure if we can fix it?</h3>
-            <p>Send a photo or two, what it is, and where it is. Or call and ask.</p>
-          </div>
-          <a class="send-button" href="mailto:redroosterwelding@gmail.com">Email us a photo</a>
-        </div>
-      </div>
-    </div>
-
-    <section class="about" aria-labelledby="about-heading">
+    <section class="about" id="about" aria-labelledby="about-heading" tabindex="-1">
       <div class="frame">
         <div class="about-intro">
           <h2 id="about-heading">About Red Rooster Welding</h2>
-          <ul>
-            <li>Residential and commercial</li>
-            <li>In business for over 23 years</li>
-          </ul>
-          <p>We’ve also been family-owned and operated from the start.</p>
+          <p>We’ve been family-owned and operated from the start. We weld for residential and commercial customers.</p>
         </div>
         <div class="promise seam-top">
           <blockquote>
             <p>“Here at Red Rooster Welding, we promise to never unfairly take advantage of someone who needs our services. We pride ourselves on our honesty and integrity and we firmly believe that you’ll see the difference when you choose our company.”</p>
           </blockquote>
-          <div class="badge-seal promise-seal">
-            <img src="img/badge.webp" width="520" height="544"
-              srcset="img/badge-160.webp 160w, img/badge.webp 520w"
-              sizes="(max-width: 680px) 100px, (max-width: 1430px) 13vw, 172px"
-              loading="lazy" alt="Red Rooster Welding and Fabrication">
+          <div class="about-proof">
+            <p class="about-stat">Over <strong>23</strong> <span>years in business</span></p>
+            <div class="badge-seal promise-seal">
+              <img src="img/badge.webp" width="520" height="544"
+                srcset="img/badge-160.webp 160w, img/badge.webp 520w"
+                sizes="(max-width: 1074px) 52px, (max-width: 1432px) 4.8vw, 69px"
+                loading="lazy" alt="Red Rooster Welding and Fabrication">
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="contact" id="contact" aria-labelledby="contact-heading" data-call-contact>
+    <section class="contact" id="contact" aria-labelledby="contact-heading" tabindex="-1" data-call-contact>
       <div class="frame">
-        <h2 id="contact-heading" class="contact-heading">Call or email us today<br>for a consultation.</h2>
+        <h2 id="contact-heading" class="contact-heading">Let’s talk about your job.</h2>
+        <p class="contact-copy">Call or email us for a consultation.</p>
         <div class="contact-grid">
           <div class="contact-phone">
             <h3>Phone</h3>
